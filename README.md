@@ -3,8 +3,16 @@
 </h1>
     
 <div align="center">
- 
-Full-stack web developer and Master’s student curious about how software works at every level — from modern web applications to low-level systems explored through personal projects in C and assembly.
+
+🖥️ Interested in system administration, infrastructure and automation.
+
+🐧 Working with Linux, Windows, virtualization and Active Directory.
+
+⚙️ Experienced with Docker, Git, CI/CD pipelines and Ansible.
+
+💻 Programming with Python, Bash, Java and more.
+
+🚀 Always learning, building and exploring new technologies.
  
  </div>
  <br>
